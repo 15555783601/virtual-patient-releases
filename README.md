@@ -4,14 +4,16 @@
 
 ## 下载客户端
 
-**Windows x64 内测版 v0.2.0** 适用于 Windows 10 和 11，安装包约 109 MiB，暂未进行代码签名。
+**Windows x64 内测版 v0.2.1** 适用于 Windows 10 和 11，安装包约 109 MiB，暂未进行代码签名。
 
-- 腾讯云广州 · [下载安装程序](https://vp-releases-1257766757.cos.ap-guangzhou.myqcloud.com/v0.2.0/VP-Setup-0.2.0-x64.exe) · [SHA-256 校验文件](https://vp-releases-1257766757.cos.ap-guangzhou.myqcloud.com/v0.2.0/SHA256SUMS.txt)
-- GitHub · [下载安装程序](https://github.com/15555783601/virtual-patient-releases/releases/download/v0.2.0/VP-Setup-0.2.0-x64.exe) · [SHA-256 校验文件](https://github.com/15555783601/virtual-patient-releases/releases/download/v0.2.0/SHA256SUMS.txt)
+- 腾讯云广州 · [下载安装程序](https://vp-releases-1257766757.cos.ap-guangzhou.myqcloud.com/v0.2.1/VP-Setup-0.2.1-x64.exe) · [SHA-256 校验文件](https://vp-releases-1257766757.cos.ap-guangzhou.myqcloud.com/v0.2.1/SHA256SUMS.txt)
+- GitHub · [下载安装程序](https://github.com/15555783601/virtual-patient-releases/releases/download/v0.2.1/VP-Setup-0.2.1-x64.exe) · [SHA-256 校验文件](https://github.com/15555783601/virtual-patient-releases/releases/download/v0.2.1/SHA256SUMS.txt)
 
-[查看版本说明](https://github.com/15555783601/virtual-patient-releases/releases/tag/v0.2.0)
+[查看版本说明](https://github.com/15555783601/virtual-patient-releases/releases/tag/v0.2.1)
 
-首次使用可选择离线体验。云端课件需要已获授权的账号。本版本需要手动更新。
+首次使用可选择离线体验。云端课件需要已获授权的账号。从 v0.2.0 升级需退出旧版并手动安装一次。v0.2.1 起支持自动检查与后台下载，确认后打开安装程序。
+
+**安全提示**　SmartScreen 可能显示“未知发布者”。请核对下载来源和 SHA-256。无法确认时请取消安装，不要关闭系统防护。
 
 ## 参与课堂
 
